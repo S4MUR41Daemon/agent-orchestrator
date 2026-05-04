@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -m py_compile utils/secrets.py utils/image_client.py utils/music_client.py utils/nim_client.py app.py)",
+      "Bash(gh --version)"
+    ]
+  }
+}
